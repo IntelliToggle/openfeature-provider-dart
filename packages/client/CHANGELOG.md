@@ -1,5 +1,9 @@
 # Changelog
 
+**Unreleased**
+
+- Point the package repository link to IntelliToggle's Dart providers on GitHub.
+
 ## 0.0.1-beta.4
 
 - Align the client provider with published OpenFeature client SDK `0.0.1`.
