@@ -1,6 +1,7 @@
-# Contributing to Intellitoggle
+# Contributing to IntelliToggle
 
-Thank you for considering contributing to the Intellitoggle.
+The [IntelliToggle Dart repository](https://github.com/IntelliToggle/openfeature-provider-dart)
+contains the source for both the server and client providers.
 
 ## Quicklinks
 
@@ -12,8 +13,8 @@ Thank you for considering contributing to the Intellitoggle.
 - [Reporting Bugs](#reporting-bugs)
 - [Feature Requests](#feature-requests)
 - [Improving Documentation](#improving-documentation)
-- [Support Tiers](#support-tiers)
-- [SDKs and Aortem Integration](#sdks-and-aortem-integration)
+- [Dart support policy](doc/dart-support-policy.md)
+- [Licensing](#licensing)
 - [Available Versions](#available-versions)
 - [Community](#community)
 
@@ -126,7 +127,10 @@ Join the discussion on issues, contribute to pull requests, or reach out through
 
 ## Licensing
 
-All Intellitoggle packages are licensed under BSD-3, except for the *services packages*, which uses the ELv2 license, and are licensed from third party software Aortem Inc. In short, this means that you can, without limitation, use any of the client packages in your app as long as you do not offer the SDK's or services as a cloud service to 3rd parties (this is typically only relevant for cloud service providers).  See the [LICENSE](LICENSE.md) file for more details.
+See the [repository license](LICENSE) and the license included with the
+package you are contributing to. The [Dart server](packages/server/LICENSE)
+and [Dart client](packages/client/LICENSE) each include their own license.
+Preserve the original copyright notices.
 
 ## Acknowledgments
 

@@ -1,3 +1,7 @@
+**Unreleased**
+
+- Point the package repository link to IntelliToggle's Dart providers on GitHub.
+
 ## [0.0.16]
 
 - Report definitive project/environment/authentication/scope readiness rejection as
