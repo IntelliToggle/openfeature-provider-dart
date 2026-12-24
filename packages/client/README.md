@@ -5,22 +5,23 @@ IntelliToggle through the static-context OpenFeature Dart Client SDK. It
 includes a web-compatible remote OFREP provider and a no-network snapshot
 provider.
 
-The [published client provider](https://pub.dev/packages/openfeature_provider_intellitoggle_client)
-`0.0.1-beta.4` uses the OpenFeature Dart Client SDK `0.0.1` and requires
+The [client provider](https://pub.dev/packages/openfeature_provider_intellitoggle_client)
+`0.0.1` uses the OpenFeature Dart Client SDK `0.0.1` and requires
 Dart `3.10.0` or later within Dart 3.x.
 
-The client SDK/provider support plan covers the current stable Dart minor and
-three previous minors (N through N-3). Flutter must bundle a compatible Dart
-version; native-device and live-service acceptance are separate from this Dart
-VM/Chrome compatibility matrix. See the [support policy](../../doc/dart-support-policy.md).
+The client support window covers the current stable Dart minor and the three
+previous minors. For Flutter apps, check the bundled Dart version with
+`flutter --version`. The snapshot example requires Dart 3.12.2 or later within
+Dart 3.x. VM and Chrome checks do not establish native device or live service
+coverage.
 
 ```yaml
 dependencies:
   openfeature_dart_client_sdk: 0.0.1
-  openfeature_provider_intellitoggle_client: 0.0.1-beta.4
+  openfeature_provider_intellitoggle_client: 0.0.1
 ```
 
-The [Flutter beta demo](example/flutter_snapshot_demo/) validates this provider
+The [Flutter snapshot demo](example/flutter_snapshot_demo/) validates this provider
 in a real Flutter web application without adding Flutter to the provider's
 dependency graph. The standalone Dart web smoke target lives at
 `test/web_compile_smoke.dart`.

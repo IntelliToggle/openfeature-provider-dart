@@ -1,6 +1,6 @@
 name: openfeature_provider_intellitoggle_client
 description: IntelliToggle OFREP and snapshot providers for the OpenFeature Dart Client SDK.
-version: 0.0.1-beta.4
+version: 0.0.1
 homepage: https://intellitoggle.com
 repository: https://github.com/IntelliToggle/openfeature-provider-dart
 

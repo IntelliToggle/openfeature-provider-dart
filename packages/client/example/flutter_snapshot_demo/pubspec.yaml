@@ -1,5 +1,5 @@
-name: intellitoggle_flutter_beta_demo
-description: IntelliToggle snapshot-provider validation for the OpenFeature Dart client SDK beta.
+name: intellitoggle_flutter_snapshot_demo
+description: IntelliToggle snapshot-provider validation for the OpenFeature Dart Client SDK.
 publish_to: 'none'
 version: 0.1.0+1
 
@@ -9,6 +9,7 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
+  material_ui: 1.2.0
   openfeature_provider_intellitoggle_client:
     path: ../..
 
