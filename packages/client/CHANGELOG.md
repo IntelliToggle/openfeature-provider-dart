@@ -1,6 +1,13 @@
 # Changelog
 
-**Unreleased**
+## 0.0.1
+
+- First stable release of the remote OFREP and offline snapshot providers.
+- Keep the public API and runtime behavior of 0.0.1-beta.4. Applications can
+  update the provider constraint to `^0.0.1` without changing imports.
+- Require Dart `^3.10.0` and the OpenFeature Dart Client SDK `^0.0.1`.
+- Use the standalone Material UI package in the Flutter snapshot example.
+  The Dart provider itself has no Flutter dependency.
 
 - Point the package repository link to IntelliToggle's Dart providers on GitHub.
 

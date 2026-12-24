@@ -1,5 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:intellitoggle_flutter_beta_demo/main.dart';
+import 'package:intellitoggle_flutter_snapshot_demo/main.dart';
 import 'package:openfeature_provider_intellitoggle_client/openfeature_provider_intellitoggle_client.dart';
 
 void main() {
@@ -9,7 +9,7 @@ void main() {
     await OpenFeatureAPI.instance.shutdown();
     provider = IntelliToggleClientProvider.fromValues({
       'conference-demo': true,
-      'experience': 'FlutterConf LATAM beta preview',
+      'experience': 'Conference preview',
     });
     await OpenFeatureAPI.instance.setProviderAndWait(provider);
   });

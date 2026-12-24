@@ -1,11 +1,11 @@
 {
-    "name": "IntelliToggle + OpenFeature Dart Beta",
-    "short_name": "IntelliToggle Beta",
+    "name": "IntelliToggle + OpenFeature Dart",
+    "short_name": "IntelliToggle",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#FFFFFF",
     "theme_color": "#6750A4",
-    "description": "Real-provider validation for the OpenFeature Dart client SDK beta.",
+    "description": "Real-provider validation for the OpenFeature Dart Client SDK.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [

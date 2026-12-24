@@ -23,7 +23,7 @@ source identity, dependency lock, unit tests, web compile and all contract resul
 The server workspace requires Dart 3.12.2 or later. Existing server validation
 and pinned-candidate contract jobs remain required. Live backend, native device,
 independent provider and API 1.0 checks are separate from the client matrix.
-The published client provider `0.0.1-beta.4` requires Dart `^3.10.0`.
+The client provider `0.0.1` keeps its Dart `^3.10.0` requirement.
 
 ## Published server provider validation, October 10, 2026
 

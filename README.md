@@ -10,7 +10,7 @@ runtime.
 | Package | Runtime model | Status |
 | --- | --- | --- |
 | [`openfeature_provider_intellitoggle`](packages/server/) | Server-side, dynamic evaluation context | [Published](https://pub.dev/packages/openfeature_provider_intellitoggle) |
-| [`openfeature_provider_intellitoggle_client`](packages/client/) | Dart and Flutter clients, remote OFREP and static snapshots | [Published beta](https://pub.dev/packages/openfeature_provider_intellitoggle_client) |
+| [`openfeature_provider_intellitoggle_client`](packages/client/) | Dart and Flutter clients, remote OFREP and static snapshots | [Published 0.0.1](https://pub.dev/packages/openfeature_provider_intellitoggle_client) |
 
 The server package retains its existing pub.dev package name, imports, and
 version history after its move to [`packages/server`](packages/server/).
