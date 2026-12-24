@@ -1,9 +1,9 @@
 # Dart SDK and provider support windows
 
-Aortem's published plan covers the client SDK/provider on the current stable
-Dart minor and three previous minors (N through N-3), and the server SDK/provider
-on the current and previous stable minor (N through N-1). These are Dart minor
-versions; Flutter's bundled Dart and native platform acceptance are separate.
+The client SDK and provider support the current stable Dart minor and the
+three previous minors (N through N-3). The server SDK and provider support
+the current and previous stable minors (N through N-1). Flutter's bundled
+Dart version and native platform compatibility are checked separately.
 
 For N=3.13 the client matrix is 3.10-3.13. The CI representatives are 3.10.0
 (the declared minimum), 3.11.0, 3.12.2 and 3.13.4 on both VM and Chrome. Run
@@ -20,11 +20,10 @@ unpublished test harness is adapted to the hosted SDK; no runtime dependency
 override hides the server workspace floor. Receipts keep exact Dart version,
 source identity, dependency lock, unit tests, web compile and all contract results.
 
-The server workspace remains Dart3.12.2+. Existing server validation and original
-pinned-candidate contract jobs remain required. Passing this controlled-transport
-client matrix is not live-backend, native-device, independent provider or API1.0
-certification. The published client provider beta.3 retains its3.12.2 floor until
-a reviewed compatibility package release is published and its archive is verified.
+The server workspace requires Dart 3.12.2 or later. Existing server validation
+and pinned-candidate contract jobs remain required. Live backend, native device,
+independent provider and API 1.0 checks are separate from the client matrix.
+The published client provider `0.0.1-beta.4` requires Dart `^3.10.0`.
 
 ## Published server provider validation, October 10, 2026
 
